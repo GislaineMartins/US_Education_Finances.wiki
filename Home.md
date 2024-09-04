@@ -81,5 +81,5 @@ str(dados)
 ```bash
 sum(is.na(dados))
 ```
-![Estrutura dos dados](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/str.png)
+![Estrutura dos dados](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/valores_ausentes.png)
 
