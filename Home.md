@@ -51,12 +51,13 @@ library(caret) # biblioteca para calcular as predições
 library(corrplot) # Para calcular matriz correlação
 ```
 
-### Metodologia
-**1) Coleta de Dados:**
+### 1) Carregar e preparar os dados:
+
+**1.1) Importar os Dados:**
 Carregando os dados do arquivo do excel.
 
 ```bash
-tabela = read.table("Student_performance_data.csv", sep = ";", dec = ",", header = TRUE)
+dados <- read.csv("districts.csv")
 ```
 
 **2) Análise Exploratória dos Dados (EDA):**
