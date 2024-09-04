@@ -61,7 +61,7 @@ dados <- read.csv("districts.csv")
 ```
 
 **1.2) Verificar e tratar dados faltantes:**<br>
-Para verificar e tratar os dados será necessário fazer uma análise exploratória dos dados antes para isso vamos usar as funções: head e summary. A função head permite visualizar as informações dos primeiros registros dos dados. A função summary tem por objetivo fazer um resumo estatísticos dos dados.
+Para verificar e tratar os dados será necessário fazer uma análise exploratória dos dados antes para isso vamos usar as funções: head, summary e str. A função head permite visualizar as informações dos primeiros registros dos dados. A função summary tem por objetivo fazer um resumo estatísticos dos dados. Com a função str é possível analisar  estrutura dos dados. 
 
 ```bash
 head(dados)
@@ -70,6 +70,11 @@ head(dados)
 
 ```bash
 summary(dados)
+```
+![Informações registros](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/summary.png)
+
+```bash
+str(dados)
 ```
 ![Informações registros](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/summary.png)
 
