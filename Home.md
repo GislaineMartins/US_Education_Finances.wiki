@@ -31,10 +31,11 @@ A pergunta que buscamos responder neste projeto é: Como posso estimar a TOTALRE
 Para fazer a instalação das bibliotecas foi necessário utilizar os seguintes comandos:
 
 ```bash
-install.packages("class")
-install.packages("corrplot")
+install.packages("ggplot2")
+install.packages("dplyr")
+install.packages("caTools")
+install.packages("Metrics")
 install.packages("caret")
-install.packages("C50")
-install.packages("e1071")
-install.packages("kernlab")
-install.packages("mlbench")
+install.packages('GGally')
+install.packages("corrplot")
+```
