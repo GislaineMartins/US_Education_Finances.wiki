@@ -68,7 +68,8 @@ head(dados)
 ```
 ![Informações registros](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/head.png)
 
-* Visualização dos dados
-![Visualização dados](https://github.com/GislaineMartins/Students-Performance/blob/master/img/histograma_variaveis.png)
+```bash
+summary(dados)
+```
 
-Através do resumo estatístico é possível perceber que:
+
