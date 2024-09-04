@@ -39,3 +39,14 @@ install.packages("caret")
 install.packages('GGally')
 install.packages("corrplot")
 ```
+
+### Utilização das bibliotecas
+```bash
+library(ggplot2)
+library(scales)
+library(dplyr)
+library(caTools) # biblioteca usada para dividir o conjunto de dados
+library(Metrics) # biblioteca para calcular as metricas
+library(caret) # biblioteca para calcular as predições
+library(corrplot) # Para calcular matriz correlação
+```
