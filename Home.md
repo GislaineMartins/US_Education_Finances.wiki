@@ -107,7 +107,7 @@ train <- subset(dados, split == TRUE)
 test <- subset(dados, split == FALSE)
 ```
 
-3) Treinamento do Modelo:
+### 3) Treinamento do Modelo:
 
 **3.1) Treinar o Modelo de Regressão Linear:**<br>
 Criando um modelos de regressão linear considerando as variáveis dependentes e independentes.
