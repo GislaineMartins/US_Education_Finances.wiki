@@ -1,4 +1,4 @@
-# Students Performance Dataset - Wiki
+# US Education Finances - Wiki
 
 ## Descrição do Projeto de Análise de Dados
 
