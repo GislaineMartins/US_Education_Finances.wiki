@@ -110,6 +110,16 @@ test <- subset(dados, split == FALSE)
 3) Treinamento do Modelo:
 
 **3.1) Treinar o Modelo de Regressão Linear:**<br>
+Criando um modelos de regressão linear considerando as variáveis dependentes e independentes.
+
+```bash
+modelo <- lm(TOTALREV ~ TFEDREV + TSTREV + TLOCREV, data = train)
+```
+
+**3.2) Resumo do modelo para visualizar os coeficientes e a significância
+
+summary(modelo)
+
 
 
 
