@@ -60,7 +60,7 @@ Carregando os dados do arquivo do excel.
 dados <- read.csv("districts.csv")
 ```
 
-**1.2) Verificar e tratar dados faltantes:**<br>
+**1.2) Verificar dados:**<br>
 Para verificar e tratar os dados será necessário fazer uma análise exploratória dos dados antes para isso vamos usar as funções: head, summary e str. A função head permite visualizar as informações dos primeiros registros dos dados. A função summary tem por objetivo fazer um resumo estatísticos dos dados. Com a função str é possível analisar  estrutura dos dados. 
 
 ```bash
