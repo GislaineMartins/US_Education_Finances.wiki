@@ -170,7 +170,7 @@ A validação cruzada é uma técnica que avalia o modelo em diferentes subconju
 set.seed(42)
 
 # Realizar K-fold cross-validation com K=10
-train_control <- trainControl(method = "cv", number = 10)
+train_control <- trainControl(method = "cv", k= 10)
 modelo_cv <- train(TOTALREV ~ TFEDREV + TSTREV + TLOCREV, data = dados, method = "lm", trControl = train_control)
 
 # Resultados da validação cruzada
