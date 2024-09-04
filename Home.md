@@ -84,3 +84,11 @@ sum(is.na(dados))
 ![Estrutura dos dados](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/valores_ausentes.png)
 
 Como só vamos criar o modelo em baseado nas variáveis  TOTALREV, TFEDREV, TSTREV, TLOCREV que são as variáveis dependente e independentes, foi feito a verificação dos valores faltantes somente nas colunas que contém essas variáveis.
+
+### 2) Divisão dos dados de treino e teste:
+
+**2.1) Divisão em variáveis dependentes e independentes:**
+
+**2.2) Divisão em treino e teste:**
+
+
