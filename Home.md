@@ -156,7 +156,7 @@ MAE: é a média das diferenças absolutas entre os valores previstos e os valor
 
 ### 6) Ajustes e melhorias no modelo:
 
-Considerando que pode ter acontecido um Overfitting no modelo de dados. Ou seja, o modelo pode ter capturado ruído nos dados, e isso é comum se modelo foi treinado e testado nos mesmos dados ou se há muitas variáveis independentes. Sendo assim, para tentar adquirir melhor resultado será feito uma validação cruzada. 
+Considerando que pode ter acontecido um Overfitting no modelo de dados. Ou seja, o modelo pode ter capturado ruído nos dados, e isso é comum se o modelo foi treinado e testado nos mesmos dados ou se há muitas variáveis independentes. Sendo assim, para tentar adquirir melhor resultado será feito uma validação cruzada. 
 
 **6.1) Transformação dos dados** <br>
 
