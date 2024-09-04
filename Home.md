@@ -66,7 +66,7 @@ Para verificar e tratar os dados será necessário fazer uma análise explorató
 ```bash
 head(dados)
 ```
-![Informações registtros](https://github.com/GislaineMartins/Students-Performance/blob/master/img/img01.png)
+![Informações registros](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/head.png)
 
 * Visualização dos dados
 ![Visualização dados](https://github.com/GislaineMartins/Students-Performance/blob/master/img/histograma_variaveis.png)
