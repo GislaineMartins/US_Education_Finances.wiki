@@ -87,8 +87,25 @@ Como só vamos criar o modelo em baseado nas variáveis  TOTALREV, TFEDREV, TSTR
 
 ### 2) Divisão dos dados de treino e teste:
 
-**2.1) Divisão em variáveis dependentes e independentes:**
+**2.1) Divisão em variáveis dependentes e independentes:**<br>
+
+Formulação: TOTALREV como variável **dependente** e TFEDREV, TSTREV, TLOCREV como variáveis **independentes**.
+
 
 **2.2) Divisão em treino e teste:**
+
+Definir uma semente para reprodutibilidade
+```bash
+set.seed(42)
+```
+
+Dividir os dados em treino (70%) e teste (30%)
+
+```bash
+split <- sample.split(dados$TOTALREV, SplitRatio = 0.7)
+train <- subset(dados, split == TRUE)
+test <- subset(dados, split == FALSE)
+```
+
 
 
