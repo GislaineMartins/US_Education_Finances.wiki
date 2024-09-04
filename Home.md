@@ -116,11 +116,14 @@ Criando um modelos de regressão linear considerando as variáveis dependentes e
 modelo <- lm(TOTALREV ~ TFEDREV + TSTREV + TLOCREV, data = train)
 ```
 
-**3.2) Resumo do modelo para visualizar os coeficientes e a significância
+**3.2) Resumo do modelo para visualizar os coeficientes e a significância**
 
 ```bash
 summary(modelo)
 ```
+![Estrutura dos dados](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/resumo_modelo.png)
+
+
 
 
 
