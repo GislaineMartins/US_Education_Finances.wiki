@@ -162,7 +162,25 @@ Considerando que pode ter acontecido um Overfitting no modelo de dados. Ou seja,
 
 **6.2) Cross_Validation(Validação cruzada)** <br>
 A validação cruzada é uma técnica que avalia o modelo em diferentes subconjuntos dos dados, ajudando a verificar se o desempenho do modelo é consistente
-- **K-Fold Cross-Validation**: Divide os dados em K subconjuntos, treine o modelo em K-1 subconjuntos, e teste-o no subconjunto restante. Isso é feito de forma repetida para todos os K subconjuntos.
+- **K-Fold Cross-Validation**: Divide os dados em K subconjuntos, treine o modelo em K-1 subconjuntos, e teste-o no subconjunto restante. Isso é feito de forma repetida para todos os K subconjuntos. Como é possível perceber, o valor escolhido para k é 10, pois temos um agrande variedade de dados o que torna possível separar em muito subconjunto de teste.
+
+```bash
+
+# Definir a semente para reprodutibilidade
+set.seed(42)
+
+# Realizar K-fold cross-validation com K=10
+train_control <- trainControl(method = "cv", number = 10)
+modelo_cv <- train(TOTALREV ~ TFEDREV + TSTREV + TLOCREV, data = dados, method = "lm", trControl = train_control)
+
+# Resultados da validação cruzada
+print(modelo_cv)
+
+```
+
+
+
+
 
 
 
