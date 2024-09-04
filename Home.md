@@ -175,8 +175,9 @@ modelo_cv <- train(TOTALREV ~ TFEDREV + TSTREV + TLOCREV, data = dados, method =
 
 # Resultados da validação cruzada
 print(modelo_cv)
-
 ```
+![Valores metrica](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/modelo_cv.png)
+
 
 
 
