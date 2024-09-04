@@ -71,5 +71,6 @@ head(dados)
 ```bash
 summary(dados)
 ```
+![Informações registros](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/summary.png)
 
 
