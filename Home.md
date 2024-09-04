@@ -50,3 +50,24 @@ library(Metrics) # biblioteca para calcular as metricas
 library(caret) # biblioteca para calcular as predições
 library(corrplot) # Para calcular matriz correlação
 ```
+
+### Metodologia
+**1) Coleta de Dados:**
+Carregando os dados do arquivo do excel.
+
+```bash
+tabela = read.table("Student_performance_data.csv", sep = ";", dec = ",", header = TRUE)
+```
+
+**2) Análise Exploratória dos Dados (EDA):**
+* Resumo estatisticos dos dados
+
+```bash
+summary(tabela)
+```
+![Resumo dos dados](https://github.com/GislaineMartins/Students-Performance/blob/master/img/img01.png)
+
+* Visualização dos dados
+![Visualização dados](https://github.com/GislaineMartins/Students-Performance/blob/master/img/histograma_variaveis.png)
+
+Através do resumo estatístico é possível perceber que:
