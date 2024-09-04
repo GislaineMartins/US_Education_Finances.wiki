@@ -71,11 +71,11 @@ head(dados)
 ```bash
 summary(dados)
 ```
-![Informações registros](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/summary.png)
+![Resumo estatistico](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/summary.png)
 
 ```bash
 str(dados)
 ```
-![Informações registros](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/summary.png)
+![Estrutura dos dados](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/str.png)
 
 
