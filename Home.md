@@ -144,7 +144,7 @@ cat("R²: ", r2_val, "\n")
 cat("RMSE: ", rmse_val, "\n")
 cat("MAE: ", mae_val, "\n")
 ```
-
+Resultado dos valores das métricas
 ![Valores metrica](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/valores_metricas.png)
 
 
