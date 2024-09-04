@@ -24,7 +24,7 @@ Variaveis presentes no dataset:
 - TCAPOUT = Despesa total de desembolso de capital
 
 ### Pergunta de Pesquisa
-A pergunta que buscamos responder neste projeto é: Qual será a classificação de nota (GradeClass) de um aluno novo, dado seu perfil (por exemplo, idade, tempo de estudo semanal, faltas, etc.)?
+A pergunta que buscamos responder neste projeto é: Como posso estimar a TOTALREV (Receita total) de um distrito escolar com base nas receitas federais (TFEDREV), estaduais (TSTREV) e locais (TLOCREV)?
 
 ### Instalação de bibliotecas
 
