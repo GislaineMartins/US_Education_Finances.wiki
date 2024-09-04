@@ -123,10 +123,7 @@ summary(modelo)
 ```
 ![Estrutura dos dados](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/resumo_modelo.png)
 
-**Interpretação dos resultados**<br>
-R2 = 1: Isso geralmente é um sinal de que o modelo se ajustou muito bem aos dados. No entanto, também pode indicar um possível **overfitting**, especialmente se o modelo foi treinado e avaliado no mesmo conjunto de dados ou se há alta colinearidade entre as variáveis independentes. <br>
-RMSE: Apresenta um valor extrematente baixo. Sugere que o modelo tem erros de predição quase insignificantes. Isso, junto com o R² igual a 1, reforça a possibilidade de overfitting<br>
-MAE: é a média das diferenças absolutas entre os valores previstos e os valores reais. Assim como o RMSE, um valor de MAE extremamente baixo indica que as predições do modelo são quase idênticas aos valores reais
+**OBSERVAÇÃO: EXPLICAR QUAIS AS AARIAVEIS IMPORTANTES PARA AVALIAÇÃO NO RESUMO ACIMA**
 
 ### 4) Avaliação do Modelo:
 **4.1) Predições no conjunto de teste** <br>
@@ -150,6 +147,11 @@ cat("MAE: ", mae_val, "\n")
 Resultado dos valores das métricas<br>
 
 ![Valores metrica](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/valores_metricas.png)
+
+**Interpretação dos resultados**<br>
+R2 = 1: Isso geralmente é um sinal de que o modelo se ajustou muito bem aos dados. No entanto, também pode indicar um possível **overfitting**, especialmente se o modelo foi treinado e avaliado no mesmo conjunto de dados ou se há alta colinearidade entre as variáveis independentes. <br>
+RMSE: Apresenta um valor extrematente baixo. Sugere que o modelo tem erros de predição quase insignificantes. Isso, junto com o R² igual a 1, reforça a possibilidade de overfitting<br>
+MAE: é a média das diferenças absolutas entre os valores previstos e os valores reais. Assim como o RMSE, um valor de MAE extremamente baixo indica que as predições do modelo são quase idênticas aos valores reais
 
 
 
