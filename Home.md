@@ -154,6 +154,14 @@ R2 = 1: Isso geralmente é um sinal de que o modelo se ajustou muito bem aos dad
 RMSE: Apresenta um valor extrematente baixo. Sugere que o modelo tem erros de predição quase insignificantes. Isso, junto com o R² igual a 1, reforça a possibilidade de overfitting<br>
 MAE: é a média das diferenças absolutas entre os valores previstos e os valores reais. Assim como o RMSE, um valor de MAE extremamente baixo indica que as predições do modelo são quase idênticas aos valores reais
 
+### 6) Ajustes e melhorias no modelo:
+
+Considerando que pode ter acontecido um Overfitting no modelo de dados. Ou seja, o modelo pode ter capturado ruído nos dados, e isso é comum se modelo foi treinado e testado nos mesmos dados ou se há muitas variáveis independentes. Sendo assim, para tentar adquirir melhor resultado será feito uma validação cruzada. 
+
+**6.1) Transformação dos dados** <br>
+
+**6.2) Cross_Validation** <br>
+
 
 
 
