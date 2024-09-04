@@ -123,9 +123,31 @@ summary(modelo)
 ```
 ![Estrutura dos dados](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/resumo_modelo.png)
 
+**OBSERVAÇÃO: EXPLICAR UM POUCO OS VALORES DAS MÉTRICAS DO RESUMO**
+
 ### 4) Avaliação do Modelo:
 **4.1) Predições no conjunto de teste** <br>
 Para realizar predições no conjunto de teste e avalie o modelo foram utilizadas as seguintes métricas de desempenho: R², RMSE e MAE.
+
+```bash
+# Calcular RMSE
+rmse_val <- rmse(test$TOTALREV, predicoes)
+
+# Calcular MAE
+mae_val <- mae(test$TOTALREV, predicoes)
+
+# Calcular R²
+r2_val <- summary(modelo)$r.squared
+
+# Exibir os resultados
+cat("R²: ", r2_val, "\n")
+cat("RMSE: ", rmse_val, "\n")
+cat("MAE: ", mae_val, "\n")
+```
+
+
+
+
 
 
 
