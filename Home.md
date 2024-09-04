@@ -160,7 +160,9 @@ Considerando que pode ter acontecido um Overfitting no modelo de dados. Ou seja,
 
 **6.1) Transformação dos dados** <br>
 
-**6.2) Cross_Validation** <br>
+**6.2) Cross_Validation(Validação cruzada)** <br>
+A validação cruzada é uma técnica que avalia o modelo em diferentes subconjuntos dos dados, ajudando a verificar se o desempenho do modelo é consistente
+- **K-Fold Cross-Validation**: Divide os dados em K subconjuntos, treine o modelo em K-1 subconjuntos, e teste-o no subconjunto restante. Isso é feito de forma repetida para todos os K subconjuntos.
 
 
 
