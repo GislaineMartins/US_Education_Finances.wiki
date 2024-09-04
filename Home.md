@@ -118,7 +118,10 @@ modelo <- lm(TOTALREV ~ TFEDREV + TSTREV + TLOCREV, data = train)
 
 **3.2) Resumo do modelo para visualizar os coeficientes e a significância
 
+```bash
 summary(modelo)
+```
+
 
 
 
