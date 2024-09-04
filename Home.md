@@ -178,6 +178,8 @@ print(modelo_cv)
 ```
 ![Valores metrica](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/modelo_cv.png)
 
+Observando os resultados acima é podemos perceber que o valor de 9.100569e-08 indica o erro quadrático médio das previsões. Esse valor muito baixo sugere que o modelo teve uma performance quase perfeita, já que o erro é próximo de zero. O valor de 1 indica que o modelo explica 100% da variância dos dados. Um valor de R² igual a 1 significa que as previsões do modelo são exatamente perfeitas para os dados de teste, o que é bastante incomum, especialmente em cenários reais. Assim como o RMSE, um MAE próximo de zero sugere que o modelo está prevendo os valores quase com perfeição.
+
 
 
 
