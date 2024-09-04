@@ -123,6 +123,12 @@ summary(modelo)
 ```
 ![Estrutura dos dados](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/resumo_modelo.png)
 
+### 4) Avaliação do Modelo:
+**4.1) Predições no conjunto de teste** <br>
+Para realizar predições no conjunto de teste e avalie o modelo foram utilizadas as seguintes métricas de desempenho: R², RMSE e MAE.
+
+
+
 
 
 
