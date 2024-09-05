@@ -80,7 +80,7 @@ sum(is.na(dados))
 
 Como só vamos criar o modelo em baseado nas variáveis  TOTALREV, TFEDREV, TSTREV, TLOCREV que são as variáveis dependente e independentes, foi feito a verificação dos valores faltantes somente nas colunas que contém essas variáveis.
 
-**1.3) Converter Tipos de Dados:**<br>
+**1.3) Tipos de Dados:**<br>
 Com a função str é possível analisar a estrutura dos dados para saber quais variaveis são inteiras e quais são caracteres.
 
 ```bash
