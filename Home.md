@@ -102,10 +102,10 @@ dados$TLOCREV <- scale(dados$TLOCREV)
 
 ```bash
 # Histograma das variáveis independentes
-# Aplicando a transformação raiz quadrada como alternativa
+# Aplicando a transformação logaritima
 dados$TFEDREV_log <- log(dados$TFEDREV + 1)
 
-# Criando o histograma com a transformação raiz quadrada
+# Criando o histograma com a transformação logaritima
 ggplot(dados, aes(x = TFEDREV_log)) +
   geom_histogram(binwidth = 0.1, fill = "red", color = "black") +
   labs(title = "Histograma de TFEDREV", x = "TFEDREV", y = "Frequência")
