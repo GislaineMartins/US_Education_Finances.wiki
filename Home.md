@@ -210,7 +210,9 @@ ggplot(dados, aes(x = TOTALREV, y = previsoes)) +
   geom_abline(intercept = 0, slope = 1, color = "red") +
   labs(title = "Predição vs Realidade", x = "TOTALREV Real", y = "TOTALREV Previsto")
 ```
-![Valores metrica](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/Predi%C3%A7%C3%A3o_e_realidade.png)
+![previsao modelo](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/Predi%C3%A7%C3%A3o_e_realidade.png)
+
+Como é possível analisar no gráfico acima temos um gráfico linear. Sendo assim, podemos dizer que o modelo segui bem ajustado.
 
 
 
