@@ -316,7 +316,9 @@ ggplot(dados, aes(x = TOTALREV, y = previsoes)) +
 Como é possível analisar no gráfico acima temos um gráfico linear. Sendo assim, podemos dizer que o modelo segui bem ajustado, pois o valor da predição é bem ajustado com a realidade.
 
 ### 7) Conclusão:
-OBSERVAÇÃO: COLOCAR AQUI A CONCLUSÃO DO PROJETO
+Este projeto demonstrou a importância da análise financeira nos distritos escolares e como técnicas de aprendizado de máquina podem auxiliar na previsão de tendências de receitas. No entanto, o estudo também destaca a necessidade de cautela ao interpretar os resultados de modelos muito bem ajustados, uma vez que podem indicar um superajuste aos dados de treinamento. Futuras investigações poderiam explorar outras variáveis não incluídas neste estudo ou aplicar métodos mais robustos para evitar overfitting.
+
+O trabalho realizado fornece uma base sólida para análises mais aprofundadas no campo de finanças públicas e demonstra o potencial de uso de modelos preditivos para auxiliar na tomada de decisão em políticas educacionais.
 
 
 
