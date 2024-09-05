@@ -108,6 +108,8 @@ dados$TLOCREV <- scale(dados$TLOCREV)
 **1.7) Visualização das matriz correlação das variáveis:**<br>
 ![Matriz correlacao](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/matriz_correlacao.png)
 
+Como é possível perceber todas as variáveis independentes estão muito bem relacionadas com e variável dependente TOTALREV, pois todas possuem o valores bem próximos de 1. Além disso,  todas possuem valores acima de 0,9. 
+
 ### 2) Divisão dos dados de treino e teste:
 
 **2.1) Divisão em variáveis dependentes e independentes:**<br>
