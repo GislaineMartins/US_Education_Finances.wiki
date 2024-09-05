@@ -85,6 +85,15 @@ sum(is.na(dados))
 
 Como só vamos criar o modelo em baseado nas variáveis  TOTALREV, TFEDREV, TSTREV, TLOCREV que são as variáveis dependente e independentes, foi feito a verificação dos valores faltantes somente nas colunas que contém essas variáveis.
 
+**1.3) Padronização das variáveis dependentes e independentes:**<br>
+
+```bash
+dados$TOTALREV <- scale(dados$TOTALREV)
+dados$TFEDREV <- scale(dados$TFEDREV)
+dados$TSTREV <- scale(dados$TSTREV)
+dados$TLOCREV <- scale(dados$TLOCREV)
+```
+
 **OBSERVAÇÃO: COLOCAR AQUI AS VISUALIZAÇÕES DOS DADOS DE DISPERSÃO E HISTOGRAMA PARA AS VARIAVEL DEPENDENTE E INDEPENDENTES**
 
 **OBSERVAÇÃO: COLOCAR AS TRANSFORMAÇÕES FEITAS NAS VARIAVEIS, PARA JUSTIFICAR O GRAFICO DE HISTOGRAMA**
