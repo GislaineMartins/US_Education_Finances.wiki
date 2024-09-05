@@ -145,6 +145,26 @@ Como é possível perceber todas as variáveis independentes estão muito bem re
 **1.8) Visualização do gráfico de dispersão das variáveis correlacionadas:**<br>
 Os gráficos de dispersão ajudam a visualizar a relação entre a variável dependente e as variáveis independentes.
 
+```bash
+# Gráfico de dispersão de TOTALREV versus TFEDREV
+ggplot(dados, aes(x = TFEDREV, y = TOTALREV)) +
+  geom_point(color = "blue") +
+  geom_smooth(method = "lm", color = "red") +
+  labs(title = "Dispersão entre TFEDREV e TOTALREV", x = "TFEDREV", y = "TOTALREV")
+
+# Gráfico de dispersão de TOTALREV versus TSTREV
+ggplot(dados, aes(x = TSTREV, y = TOTALREV)) +
+  geom_point(color = "green") +
+  geom_smooth(method = "lm", color = "red") +
+  labs(title = "Dispersão entre TSTREV e TOTALREV", x = "TSTREV", y = "TOTALREV")
+
+# Gráfico de dispersão de TOTALREV versus TLOCREV
+ggplot(dados, aes(x = TLOCREV, y = TOTALREV)) +
+  geom_point(color = "purple") +
+  geom_smooth(method = "lm", color = "red") +
+  labs(title = "Dispersão entre TLOCREV e TOTALREV", x = "TLOCREV", y = "TOTALREV")
+```
+
 ![Dispersao correlacao](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/dispersao_todas_variaveis.png)
 
 ### 2) Divisão dos dados de treino e teste:
