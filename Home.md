@@ -217,6 +217,8 @@ ggplot(dados, aes(x = TOTALREV, y = previsoes)) +
 
 Como é possível analisar no gráfico acima temos um gráfico linear. Sendo assim, podemos dizer que o modelo segui bem ajustado, pois o valor da predição é bem ajustado com a realidade.
 
+### 7) Conclusão:
+
 
 
 
