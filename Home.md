@@ -110,6 +110,11 @@ dados$TLOCREV <- scale(dados$TLOCREV)
 
 Como é possível perceber todas as variáveis independentes estão muito bem relacionadas com a variável dependente TOTALREV, pois todas possuem o valores acima de 0,9. 
 
+**1.8) Visualização do gráfico de dispersão das variáveis correlacionadas:**<br>
+Os gráficos de dispersão ajudam a visualizar a relação entre a variável dependente e as variáveis independentes.
+
+![Dispersao correlacao]()
+
 ### 2) Divisão dos dados de treino e teste:
 
 **2.1) Divisão em variáveis dependentes e independentes:**<br>
