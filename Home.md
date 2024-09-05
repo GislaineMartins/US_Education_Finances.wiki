@@ -93,6 +93,7 @@ dados$TFEDREV <- scale(dados$TFEDREV)
 dados$TSTREV <- scale(dados$TSTREV)
 dados$TLOCREV <- scale(dados$TLOCREV)
 ```
+**1.4) Visualização dos dados com gráfico de dispersão:**<br>
 
 **OBSERVAÇÃO: COLOCAR AQUI AS VISUALIZAÇÕES DOS DADOS DE DISPERSÃO E HISTOGRAMA PARA AS VARIAVEL DEPENDENTE E INDEPENDENTES**
 
