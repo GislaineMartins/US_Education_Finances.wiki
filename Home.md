@@ -198,7 +198,7 @@ ggplot(data = NULL, aes(x = fitted, y = residuos)) +
 ![Valores metrica](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/grafico_residuos.png)
 
 
-**6.4) Gráfico de Predição vx Realidade** <br>
+**6.4) Gráfico de Predição vs Realidade** <br>
 
 ```bash
 # Previsões do modelo
@@ -212,7 +212,7 @@ ggplot(dados, aes(x = TOTALREV, y = previsoes)) +
 ```
 ![previsao modelo](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/Predi%C3%A7%C3%A3o_e_realidade.png)
 
-Como é possível analisar no gráfico acima temos um gráfico linear. Sendo assim, podemos dizer que o modelo segui bem ajustado.
+Como é possível analisar no gráfico acima temos um gráfico linear. Sendo assim, podemos dizer que o modelo segui bem ajustado, pois o valor da predição é bem ajustado com a realidade.
 
 
 
