@@ -100,6 +100,38 @@ dados$TLOCREV <- scale(dados$TLOCREV)
 ```
 **1.5) Visualização dos dados com gráfico de histograma:**<br>
 
+```bash
+# Histograma das variáveis independentes
+# Aplicando a transformação raiz quadrada como alternativa
+dados$TFEDREV_log <- log(dados$TFEDREV + 1)
+
+# Criando o histograma com a transformação raiz quadrada
+ggplot(dados, aes(x = TFEDREV_log)) +
+  geom_histogram(binwidth = 0.1, fill = "red", color = "black") +
+  labs(title = "Histograma de TFEDREV", x = "TFEDREV", y = "Frequência")
+
+# Verifique a presença de outliers no log-transformado
+boxplot(dados$TFEDREV_log, main="Boxplot de TFEDREV")
+
+
+# Adicionando uma pequena constante para evitar log(0)
+dados$TSTREV_log <- log(dados$TSTREV + 1)
+
+ggplot(dados, aes(x = TSTREV_log)) +
+  geom_histogram(binwidth = 0.1, fill = "green", color = "black") +
+  labs(title = "Histograma de TSTREV", x = "TSTREV", y = "Frequência")
+
+# Verifique a presença de outliers no log-transformado
+boxplot(dados$TSTREV_log, main="Boxplot de TSTREV")
+
+# Adicionando uma pequena constante para evitar log(0)
+dados$TLOCREV_log <- log(dados$TLOCREV + 1)
+
+ggplot(dados, aes(x = TLOCREV_log)) +
+  geom_histogram(binwidth = 0.1, fill = "purple", color = "black") +
+  labs(title = "Histograma de TLOCREV", x = "TLOCREV", y = "Frequência")
+```
+
 ![Histograma variaveis](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/histograma_todas_variaveis.png)
 
 **1.6) Visualização dos dados com gráfico de boxplot:**<br>
