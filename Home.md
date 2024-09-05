@@ -61,7 +61,7 @@ dados <- read.csv("districts.csv")
 ```
 
 **1.2) Verificar e tratar dados faltantes:**<br>
-Para verificar e tratar os dados será necessário fazer uma análise exploratória dos dados, para isso vamos usar as funções: **head**, **summary** e **str**. A função head permite visualizar as informações dos primeiros registros dos dados. A função summary tem por objetivo fazer um resumo estatísticos dos dados. Com a função str é possível analisar a estrutura dos dados. Para verificar os dados faltantes será usado a função **sum(is.na)** que retorna a quantidade de dados faltantes na base de dados. 
+Para verificar e tratar os dados será necessário fazer uma análise exploratória dos dados, para isso vamos usar as funções: **head** e **summary**. A função head permite visualizar as informações dos primeiros registros dos dados. A função summary tem por objetivo fazer um resumo estatísticos dos dados. Para verificar os dados faltantes será usado a função **sum(is.na)** que retorna a quantidade de dados faltantes na base de dados. 
 
 ```bash
 head(dados)
@@ -74,18 +74,23 @@ summary(dados)
 ![Resumo estatistico](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/summary.png)
 
 ```bash
-str(dados)
-```
-![Estrutura dos dados](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/str.png)
-
-```bash
 sum(is.na(dados))
 ```
 ![Estrutura dos dados](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/valores_ausentes.png)
 
 Como só vamos criar o modelo em baseado nas variáveis  TOTALREV, TFEDREV, TSTREV, TLOCREV que são as variáveis dependente e independentes, foi feito a verificação dos valores faltantes somente nas colunas que contém essas variáveis.
 
-**1.3) Padronização das variáveis dependentes e independentes:**<br>
+**1.3) Converter Tipos de Dados:**<br>
+Com a função str é possível analisar a estrutura dos dados para saber quais variaveis são inteiras e quais são caracteres.
+
+```bash
+str(dados)
+```
+![Estrutura dos dados](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/str.png)
+
+
+**1.4) Padronização das variáveis dependentes e independentes:**<br>
+
 
 ```bash
 dados$TOTALREV <- scale(dados$TOTALREV)
@@ -93,14 +98,14 @@ dados$TFEDREV <- scale(dados$TFEDREV)
 dados$TSTREV <- scale(dados$TSTREV)
 dados$TLOCREV <- scale(dados$TLOCREV)
 ```
-**1.4) Visualização dos dados com gráfico de histograma:**<br>
+**1.5) Visualização dos dados com gráfico de histograma:**<br>
 
 ![Histograma variaveis](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/histograma_todas_variaveis.png)
 
-**1.5) Visualização dos dados com gráfico de boxplot:**<br>
+**1.6) Visualização dos dados com gráfico de boxplot:**<br>
 ![Histograma variaveis](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/grafico_boxplot_todas_variaveis.png)
 
-**1.6) Visualização das matriz correlação das variáveis:**<br>
+**1.7) Visualização das matriz correlação das variáveis:**<br>
 ![Matriz correlacao](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/matriz_correlacao.png)
 
 
