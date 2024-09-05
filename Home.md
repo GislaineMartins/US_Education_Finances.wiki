@@ -113,7 +113,7 @@ Como é possível perceber todas as variáveis independentes estão muito bem re
 **1.8) Visualização do gráfico de dispersão das variáveis correlacionadas:**<br>
 Os gráficos de dispersão ajudam a visualizar a relação entre a variável dependente e as variáveis independentes.
 
-![Dispersao correlacao]()
+![Dispersao correlacao](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/dispersao_todas_variaveis.png)
 
 ### 2) Divisão dos dados de treino e teste:
 
