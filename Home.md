@@ -108,12 +108,6 @@ dados$TLOCREV <- scale(dados$TLOCREV)
 **1.7) Visualização das matriz correlação das variáveis:**<br>
 ![Matriz correlacao](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/matriz_correlacao.png)
 
-
-
-**OBSERVAÇÃO: COLOCAR AS TRANSFORMAÇÕES FEITAS NAS VARIAVEIS, PARA JUSTIFICAR O GRAFICO DE HISTOGRAMA**
-
-
-
 ### 2) Divisão dos dados de treino e teste:
 
 **2.1) Divisão em variáveis dependentes e independentes:**<br>
