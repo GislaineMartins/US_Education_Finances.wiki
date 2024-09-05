@@ -100,11 +100,14 @@ dados$TLOCREV <- scale(dados$TLOCREV)
 **1.5) Visualização dos dados com gráfico de boxplot:**<br>
 ![Histograma variaveis](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/grafico_boxplot_todas_variaveis.png)
 
+**1.6) Visualização das matriz correlação das variáveis:**<br>
+![Matriz correlacao]()
+
 
 
 **OBSERVAÇÃO: COLOCAR AS TRANSFORMAÇÕES FEITAS NAS VARIAVEIS, PARA JUSTIFICAR O GRAFICO DE HISTOGRAMA**
 
-**OBSERVAÇÃO: COLOCAR A IMAGEM DA MATRIZ DE CORRELAÇÃO**
+
 
 ### 2) Divisão dos dados de treino e teste:
 
