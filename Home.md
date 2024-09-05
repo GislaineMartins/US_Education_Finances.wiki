@@ -87,6 +87,10 @@ Como só vamos criar o modelo em baseado nas variáveis  TOTALREV, TFEDREV, TSTR
 
 **OBSERVAÇÃO: COLOCAR AQUI AS VISUALIZAÇÕES DOS DADOS DE DISPERSÃO E HISTOGRAMA PARA AS VARIAVEL DEPENDENTE E INDEPENDENTES**
 
+**OBSERVAÇÃO: COLOCAR AS TRANSFORMAÇÕES FEITAS NAS VARIAVEIS, PARA JUSTIFICAR O GRAFICO DE HISTOGRAMA**
+
+**OBSERVAÇÃO: COLOCAR A IMAGEM DA MATRIZ DE CORRELAÇÃO**
+
 ### 2) Divisão dos dados de treino e teste:
 
 **2.1) Divisão em variáveis dependentes e independentes:**<br>
