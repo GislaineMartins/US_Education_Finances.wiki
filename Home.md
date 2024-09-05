@@ -98,7 +98,7 @@ dados$TLOCREV <- scale(dados$TLOCREV)
 ![Histograma variaveis](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/histograma_todas_variaveis.png)
 
 **1.5) Visualização dos dados com gráfico de boxplot:**<br>
-![Histograma variaveis]()
+![Histograma variaveis](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/grafico_boxplot_todas_variaveis.png)
 
 
 
