@@ -159,6 +159,7 @@ MAE: é a média das diferenças absolutas entre os valores previstos e os valor
 Considerando que pode ter acontecido um Overfitting no modelo de dados. Ou seja, o modelo pode ter capturado ruído nos dados, e isso é comum se o modelo foi treinado e testado nos mesmos dados ou se há muitas variáveis independentes. Sendo assim, para tentar adquirir melhor resultado será feito uma validação cruzada. 
 
 **6.1) Transformação dos dados** <br>
+**OBSERVAÇÃO: COLOCAR AQUI AS TRANSFORMAÇÕES QUE FORAM FEITAS NOS DADOS E O MOTIVO**
 
 **6.2) Cross_Validation(Validação cruzada)** <br>
 A validação cruzada é uma técnica que avalia o modelo em diferentes subconjuntos dos dados, ajudando a verificar se o desempenho do modelo é consistente
