@@ -101,7 +101,7 @@ dados$TLOCREV <- scale(dados$TLOCREV)
 ![Histograma variaveis](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/grafico_boxplot_todas_variaveis.png)
 
 **1.6) Visualização das matriz correlação das variáveis:**<br>
-![Matriz correlacao]()
+![Matriz correlacao](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/matriz_correlacao.png)
 
 
 
