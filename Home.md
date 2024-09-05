@@ -135,6 +135,16 @@ ggplot(dados, aes(x = TLOCREV_log)) +
 ![Histograma variaveis](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/histograma_todas_variaveis.png)
 
 **1.6) Visualização dos dados com gráfico de boxplot:**<br>
+
+```bash
+boxplot(dados$TOTALREV_log, main="Boxplot de TOTALREV")
+
+boxplot(dados$TFEDREV_log, main="Boxplot de TFEDREV")
+
+boxplot(dados$TSTREV_log, main="Boxplot de TSTREV")
+
+boxplot(dados$TLOCREV_log, main="Boxplot de TLOCREV")
+```
 ![Histograma variaveis](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/grafico_boxplot_todas_variaveis.png)
 
 **1.7) Visualização das matriz correlação das variáveis:**<br>
