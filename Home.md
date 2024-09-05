@@ -85,6 +85,9 @@ sum(is.na(dados))
 
 Como só vamos criar o modelo em baseado nas variáveis  TOTALREV, TFEDREV, TSTREV, TLOCREV que são as variáveis dependente e independentes, foi feito a verificação dos valores faltantes somente nas colunas que contém essas variáveis.
 
+<span style="color: red;"><strong>OBSERVAÇÃO: COLOCAR AQUI AS VISUALIZAÇÕES DOS DADOS DE DISPERSÃO E HISTOGRAMA PARA AS VARIAVEL DEPENDENTE E INDEPENDENTES</strong></span>
+
+
 **OBSERVAÇÃO: COLOCAR AQUI AS VISUALIZAÇÕES DOS DADOS DE DISPERSÃO E HISTOGRAMA PARA AS VARIAVEL DEPENDENTE E INDEPENDENTES**
 
 ### 2) Divisão dos dados de treino e teste:
