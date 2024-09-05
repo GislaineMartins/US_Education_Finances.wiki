@@ -90,7 +90,7 @@ str(dados)
 
 
 **1.4) Padronização das variáveis dependentes e independentes:**<br>
-
+Como os dados possuem valores muito extremos, foi necessário transformar os dados para que tenham média 0 e desvio padrão 1. Para isso, utilizou-se a função scale, para padronizar nos dados.
 
 ```bash
 dados$TOTALREV <- scale(dados$TOTALREV)
