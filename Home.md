@@ -180,7 +180,20 @@ print(modelo_cv)
 
 Observando os resultados acima é podemos perceber que o valor de 9.100569e-08 indica o erro quadrático médio das previsões. Esse valor muito baixo sugere que o modelo teve uma performance quase perfeita, já que o erro é próximo de zero. O valor de 1 indica que o modelo explica 100% da variância dos dados. Um valor de R² igual a 1 significa que as previsões do modelo são exatamente perfeitas para os dados de teste, o que é bastante incomum, especialmente em cenários reais. Assim como o RMSE, um MAE próximo de zero sugere que o modelo está prevendo os valores quase com perfeição.
 
+**6.3) Gráfico de Resíduos** <br>
+Depois de ajustar o modelo de regressão, é útil plotar os resíduos para verificar a adequação do modelo.
 
+```bash
+
+# Gráfico dos resíduos
+residuos <- residuals(modelo_cv)
+fitted <- fitted(modelo_cv)
+
+ggplot(data = NULL, aes(x = fitted, y = residuos)) +
+  geom_point() +
+  geom_hline(yintercept = 0, linetype = "dashed") +
+  labs(title = "Gráfico de Resíduos", x = "Valores Ajustados", y = "Resíduos")
+```
 
 
 
