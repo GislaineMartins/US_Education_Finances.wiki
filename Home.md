@@ -138,6 +138,14 @@ ggplot(dados, aes(x = TLOCREV_log)) +
 ![Histograma variaveis](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/grafico_boxplot_todas_variaveis.png)
 
 **1.7) Visualização das matriz correlação das variáveis:**<br>
+
+```bash
+# Criar o gráfico da matriz de correlação
+par(mar = c(3, 1, 1, 1))  # Ajusta as margens para evitar corte do título
+corrplot(cor_matrix, method = "color", addCoef.col = "black",
+         tl.col = "black", tl.srt = 45)
+```
+
 ![Matriz correlacao](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/matriz_correlacao.png)
 
 Como é possível perceber todas as variáveis independentes estão muito bem relacionadas com a variável dependente TOTALREV, pois todas possuem o valores acima de 0,9. 
