@@ -95,6 +95,8 @@ dados$TLOCREV <- scale(dados$TLOCREV)
 ```
 **1.4) Visualização dos dados com gráfico de histograma:**<br>
 
+![Histograma variaveis](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/histograma_todas_variaveis.png)
+
 **OBSERVAÇÃO: COLOCAR AQUI AS VISUALIZAÇÕES DOS DADOS DE DISPERSÃO E HISTOGRAMA PARA AS VARIAVEL DEPENDENTE E INDEPENDENTES**
 
 **OBSERVAÇÃO: COLOCAR AS TRANSFORMAÇÕES FEITAS NAS VARIAVEIS, PARA JUSTIFICAR O GRAFICO DE HISTOGRAMA**
