@@ -195,6 +195,9 @@ ggplot(data = NULL, aes(x = fitted, y = residuos)) +
   labs(title = "Gráfico de Resíduos", x = "Valores Ajustados", y = "Resíduos")
 ```
 
+![Valores metrica](https://github.com/GislaineMartins/US_Education_Finances/blob/main/img/grafico_residuos.png)
+
+
 
 
 
